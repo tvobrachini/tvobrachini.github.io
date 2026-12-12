@@ -43,7 +43,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                 href={href}
                 onClick={(e) => handleNavClick(e, href)}
                 aria-current={active ? 'location' : undefined}
-                className={`transition-colors pb-1 border-b-2 hover:border-alpine-moss hover:text-alpine-crepe ${
+                className={`inline-flex min-h-11 items-center transition-colors pb-1 border-b-2 hover:border-alpine-moss hover:text-alpine-crepe ${
                   active ? 'border-alpine-moss text-alpine-crepe' : 'border-transparent'
                 }`}
               >
@@ -60,7 +60,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                 rel="noreferrer"
                 aria-label={label}
                 title={label}
-                className="p-1.5 hover:text-alpine-crepe transition-colors"
+                className="inline-flex min-h-11 min-w-11 items-center justify-center p-2 hover:text-alpine-crepe transition-colors"
               >
                 <Icon className="w-4 h-4" />
               </a>
@@ -70,7 +70,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
         {/* Mobile menu toggle */}
         <button
-          className="lg:hidden flex items-center gap-2 text-sm border border-alpine-stone px-3 py-1.5 text-alpine-cloud hover:bg-alpine-stone hover:text-alpine-crepe transition-colors"
+          className="lg:hidden flex min-h-11 items-center gap-2 text-sm border border-alpine-stone px-3 py-2 text-alpine-cloud hover:bg-alpine-stone hover:text-alpine-crepe transition-colors"
           onClick={() => setMenuOpen((prev) => !prev)}
           aria-label={menuOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={menuOpen}
@@ -91,7 +91,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                   key={href}
                   href={href}
                   aria-current={active ? 'location' : undefined}
-                  className={`transition-colors py-2 border-b border-alpine-stone/50 ${
+                  className={`transition-colors flex min-h-11 items-center py-2 border-b border-alpine-stone/50 ${
                     active ? 'text-alpine-moss' : 'text-alpine-cloud'
                   }`}
                   onClick={(e) => handleNavClick(e, href)}
@@ -107,7 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
                   href={href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 py-2 hover:text-alpine-crepe transition-colors"
+                  className="inline-flex min-h-11 items-center gap-2 py-2 hover:text-alpine-crepe transition-colors"
                 >
                   <Icon className="w-4 h-4" />
                   <span>{label}</span>

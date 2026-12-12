@@ -8,7 +8,7 @@ import { ExternalAnchor } from './ExternalAnchor';
 export const Credentials: React.FC = () => {
   return (
     <section id="credentials" className="space-y-16">
-      <SectionHeader title="Education & Credentials" />
+      <SectionHeader title="Education & Training" />
 
       <div className="grid md:grid-cols-2 gap-8">
         <Card>
@@ -22,9 +22,9 @@ export const Credentials: React.FC = () => {
                 key={item.institution}
                 className={idx > 0 ? 'border-t border-alpine-stone/50 pt-6' : undefined}
               >
-                <p className={`font-serif font-bold text-alpine-crepe ${idx === 0 ? 'text-lg' : ''}`}>
+                <h4 className={`font-serif font-bold text-alpine-crepe ${idx === 0 ? 'text-lg' : ''}`}>
                   {item.title}
-                </p>
+                </h4>
                 <p className="text-sm text-alpine-cloud mt-1">
                   <ExternalAnchor href={item.institutionUrl}>
                     <span>{item.institution}</span>

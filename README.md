@@ -7,8 +7,8 @@ This site highlights my background in IT controls, cloud security and SDLC gover
 
 ## Tech Stack
 The site is built with modern web technologies:
-*   **React** for building the interactive user interface.
-*   **Vite** as a fast and lean frontend tooling framework.
+*   **React** for building the interactive user interface, pre-rendered to static HTML at build time and hydrated in the browser.
+*   **Vite** as a fast and lean frontend tooling framework, including the SSR build used only for pre-rendering.
 *   **TypeScript** for robust typing.
 *   **Tailwind CSS** for rapid and flexible styling.
 *   **Lucide React** for lightweight, consistent SVG icons.
@@ -16,7 +16,8 @@ The site is built with modern web technologies:
 
 ## Core Features
 *   **Responsive Design:** Fully accessible across all devices from desktop to mobile.
-*   **Plain, CV-matched layout:** Tailwind CSS with a dark palette; experience, projects and skills use the same wording as the PDF CVs.
+*   **Plain, synchronized layout:** Tailwind CSS with a dark palette; hero, expertise, personal projects, experience and contact share one positioning source in `src/data/portfolio.ts`.
+*   **Pre-rendered HTML:** `npm run build` renders the React app into `dist/index.html` (`scripts/prerender.mjs`), so crawlers, ATS fetchers and no-JavaScript readers see the full page. The build fails if required content is missing or removed positioning signals return.
 *   **Interactive Timeline:** A custom-built experience timeline displaying my professional journey.
 *   **PDF CVs and print styles:** English and Portuguese CV downloads in the hero, plus a print stylesheet so printing the page (Ctrl+P) gives a clean résumé.
 *   **Automated Deployments:** Pushes to the `main` branch automatically trigger a GitHub Actions workflow to build and deploy the site using `npm run build`.
@@ -44,3 +45,5 @@ To run this project locally on your machine:
 
 ## License
 © 2026 Tiago Brachini. All rights reserved.
+
+Public CV PDFs are stored base64-encoded in `public/*.pdf.b64` and decoded into `dist/` during `npm run build` (SHA-256 verified by `scripts/decode-public-cvs.mjs`). The public versions intentionally omit email and phone; contact is via LinkedIn.

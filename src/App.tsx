@@ -6,6 +6,7 @@ import { Experience } from './components/Experience';
 import { Projects } from './components/Projects';
 import { Capabilities } from './components/Capabilities';
 import { Credentials } from './components/Credentials';
+import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ScrollToTop } from './components/ScrollToTop';
 import { scrollBehavior } from './lib/scroll';
@@ -68,15 +69,23 @@ export function App() {
       {/* Background ambient accents (hidden in print) */}
       <div className="fixed inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-alpine-basalt/20 via-transparent to-transparent print:hidden" />
 
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:border focus:border-alpine-moss focus:bg-alpine-obsidian focus:px-4 focus:py-3 focus:text-alpine-crepe"
+      >
+        Skip to main content
+      </a>
+
       {/* Navigation */}
       <Navbar activeSection={activeSection} />
 
-      <main className="max-w-4xl mx-auto px-6 pt-36 md:pt-44 pb-24 space-y-36 print:pt-4 print:space-y-12">
+      <main id="main-content" tabIndex={-1} className="mx-auto max-w-4xl space-y-32 px-6 pb-24 pt-32 print:space-y-12 print:pt-4 md:pt-40">
         <Hero />
-        <Experience />
-        <Projects />
         <Capabilities />
+        <Projects />
+        <Experience />
         <Credentials />
+        <Contact />
       </main>
 
       {/* Scroll to Top floating action */}

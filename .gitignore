@@ -10,6 +10,7 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+dist-server
 *.local
 
 # Editor directories and files
@@ -22,3 +23,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Public CV PDFs are generated at build time from public/*.pdf.b64
+public/Tiago_Brachini_CV_EN_2026.pdf
+public/Tiago_Brachini_CV_PT_2026.pdf

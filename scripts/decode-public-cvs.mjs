@@ -16,7 +16,7 @@ const CVS = [
   },
   {
     name: "Tiago_Brachini_CV_PT_2026.pdf",
-    sha256: "420bc9a808192ae859513deeb50f1bbf24798468026cfadbc878a14cb0c590bc",
+    sha256: "7f6c26d51910868bae7be589c05279d7e17cfe04f422a662dffce56aa8fe0372",
   },
 ];
 

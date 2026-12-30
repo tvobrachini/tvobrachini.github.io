@@ -109,7 +109,7 @@ export const personalInfo = {
     '10+ years in IT audit (since 2015)',
     'PwC → Stone → Mercado Livre → Nubank',
     'ITGC/ITAC · SOX/ICFR · AWS/GCP · Pix & Open Finance',
-    '2 open-source audit tools, human-gated by design',
+    '2 open-source audit tools, built for human review',
   ],
   linkedinUrl: 'https://www.linkedin.com/in/tvobrachini',
   githubUrl: 'https://github.com/tvobrachini',

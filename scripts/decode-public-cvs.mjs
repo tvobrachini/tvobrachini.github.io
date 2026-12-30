@@ -12,11 +12,11 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CVS = [
   {
     name: "Tiago_Brachini_CV_EN_2026.pdf",
-    sha256: "e91e6a3e6eb12a95cafb4a7789fe9404aab6b56367a75192f3b0fc411b5a0acd",
+    sha256: "4c1494900bd02bf38ea0c0c81bbf0dd7446ea3bbc010f4ab9f6c0d3d53800c43",
   },
   {
     name: "Tiago_Brachini_CV_PT_2026.pdf",
-    sha256: "cccbd3e0e8fb1c2afc26632da860abd38e66c48b957f0abc958aa6f5a830733f",
+    sha256: "420bc9a808192ae859513deeb50f1bbf24798468026cfadbc878a14cb0c590bc",
   },
 ];
 

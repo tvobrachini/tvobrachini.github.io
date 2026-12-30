@@ -100,7 +100,7 @@ export const personalInfo = {
   tagline: 'Global IT Audit Specialist',
   headline: 'IT internal audit for cloud, SDLC and SOX — with AI tooling a human still signs off.',
   lead:
-    '10+ years across PwC and three publicly listed fintechs (Nubank, Mercado Livre, Stone). ITGC/ITAC, SOX/ICFR, technology risk and cybersecurity audit on AWS and GCP — including Pix and Open Finance controls in Brazil. I also build the automation: Python, SQL and Scala analytics, and open-source audit tools where every AI draft goes through deterministic checks and a named human reviewer.',
+    '10+ years across PwC and three publicly listed fintechs (Nubank, Mercado Livre, Stone). ITGC/ITAC, SOX/ICFR, technology risk and cybersecurity audit on AWS and GCP — including Pix and Open Finance controls in Brazil. I also build the automation: Python, SQL and Scala analytics, and open-source audit tools that run deterministic checks on AI drafts and leave the decision to a human reviewer.',
   availability:
     'Selective about next steps. Open to conversations about fully remote IT audit, technology risk and GRC roles, with working-hours overlap across the Americas and Europe (UTC-3).',
   location: 'Bragança Paulista, São Paulo, Brazil (UTC-3)',
@@ -245,7 +245,7 @@ export const strategicProjects: StrategicProject[] = [
       '13 deterministic audit-methodology checks and a QA review, optionally on a separate model family, before human sign-off.',
       'Read-only AWS evidence collection, a SHA-256 evidence vault and OSCAL 1.2.1 Assessment Results export.',
       'Named human approver at each phase. Reviewer decisions are recorded beside the AI draft in a hash-chained trail.',
-      'Evidence from a real AWS account goes to a model only if a setting allows it. A sole practitioner can opt in to a disclosed self-review mode.',
+      'The workflow sends evidence from a real AWS account to a model only if a setting allows it. A sole practitioner can opt in to a disclosed self-review mode.',
     ],
     status:
       'Status: research prototype. The evidence layer is measured in CI; no real-model result is published yet.',
@@ -271,7 +271,7 @@ export const strategicProjects: StrategicProject[] = [
     summary:
       'Suggests Secure Controls Framework control IDs for IT policies, AWS Security Hub findings and audit scopes, for human review.',
     details: [
-      'Each suggestion carries a NIST IR 8477 relationship and quotes that code checks against the source text.',
+      'Policy and finding mappings carry a NIST IR 8477 relationship, and code checks any quotes against the source text.',
       'Retrieval shortlist contains a published-mapping control in 62% of 221 definitions, against 46% by keyword and 23% by chance.',
       'That figure is a retrieval ceiling, not an accuracy claim.',
       'Deterministic gap analysis against frameworks such as SOC 2, with CSV and OSCAL export.',

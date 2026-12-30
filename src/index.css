@@ -64,7 +64,7 @@
   html, body {
     background-color: #ffffff !important;
     color: #1a1a1a !important;
-    font-size: 11pt;
+    font-size: 9.5pt;
     line-height: 1.5;
   }
 
@@ -73,7 +73,7 @@
     page-break-after: avoid;
   }
 
-  p, li, span {
+  p, li, span, strong {
     color: #262626 !important;
   }
 
@@ -84,15 +84,10 @@
 
   .bg-alpine-basalt,
   .bg-alpine-stone,
+  .bg-alpine-stone\/50,
   .bg-alpine-obsidian {
     background-color: #ffffff !important;
     border-color: #e5e7eb !important;
-  }
-
-  /* Prevent page breaks inside cards */
-  section {
-    break-inside: avoid;
-    page-break-inside: avoid;
   }
 
   /* Hide interactive elements and web banners */

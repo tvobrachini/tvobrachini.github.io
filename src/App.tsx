@@ -56,6 +56,10 @@ export function App() {
           current = id;
         }
       }
+      // On tall windows the page ends before the last section reaches the top.
+      if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sectionIds[sectionIds.length - 1];
+      }
       setActiveSection(current);
     };
 

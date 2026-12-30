@@ -100,7 +100,7 @@ export const personalInfo = {
   tagline: 'Global IT Audit Specialist',
   headline: 'IT internal audit for cloud, SDLC and SOX — with AI tooling a human still signs off.',
   lead:
-    '10+ years across PwC and three publicly listed fintechs (Nubank, Mercado Livre, Stone). ITGC/ITAC, SOX/ICFR, technology risk and cybersecurity audit on AWS and GCP — including Pix and Open Finance controls in Brazil. I also build the automation: Python, SQL and Scala analytics, and open-source audit tools where every AI draft passes deterministic checks and a named human reviewer.',
+    '10+ years across PwC and three publicly listed fintechs (Nubank, Mercado Livre, Stone). ITGC/ITAC, SOX/ICFR, technology risk and cybersecurity audit on AWS and GCP — including Pix and Open Finance controls in Brazil. I also build the automation: Python, SQL and Scala analytics, and open-source audit tools where every AI draft goes through deterministic checks and a named human reviewer.',
   availability:
     'Selective about next steps. Open to conversations about fully remote IT audit, technology risk and GRC roles, with working-hours overlap across the Americas and Europe (UTC-3).',
   location: 'Bragança Paulista, São Paulo, Brazil (UTC-3)',
@@ -242,9 +242,10 @@ export const strategicProjects: StrategicProject[] = [
     summary:
       'Research prototype that drafts an IT audit across Planning, Fieldwork and Reporting, with human approval gates between phases.',
     details: [
-      '13 deterministic audit-methodology checks and a cross-model QA review before human sign-off.',
+      '13 deterministic audit-methodology checks and a QA review, optionally on a separate model family, before human sign-off.',
       'Read-only AWS evidence collection, a SHA-256 evidence vault and OSCAL 1.2.1 Assessment Results export.',
-      'Named human approver at each phase; AI drafts, humans decide.',
+      'Named human approver at each phase. Reviewer decisions are recorded beside the AI draft in a hash-chained trail.',
+      'Evidence from a real AWS account goes to a model only if a setting allows it. A sole practitioner can opt in to a disclosed self-review mode.',
     ],
     status:
       'Status: research prototype. The evidence layer is measured in CI; no real-model result is published yet.',
@@ -255,7 +256,7 @@ export const strategicProjects: StrategicProject[] = [
       rows: [
         ['control', 'CTRL-02 | Exception | 3 items tested, 1 exception'],
         ['quote', 'Bucket demo-analytics-exports: Verdict=PUBLIC, Reasons=ACL grants AllUsers READ'],
-        ['vault', 'e51cc5f1-1885-475b-a5f8-9da33ce8522d | quote verified in vault'],
+        ['vault', '3a38e557-cbd3-4c30-9485-d57539e9f9c4 | quote verified in vault'],
         ['review', 'Signed off at the Fieldwork gate by Ivan In-Charge (demo)'],
         ['trail', 'Chain intact (sha256), checked at export'],
         ['export', 'OSCAL 1.2.1 Assessment Results'],
@@ -266,15 +267,16 @@ export const strategicProjects: StrategicProject[] = [
     title: 'SCF Auto-Crosswalker',
     repoUrl: 'https://github.com/tvobrachini/scf-auto-crosswalker',
     caseStudyUrl: 'https://github.com/tvobrachini/scf-auto-crosswalker/blob/main/CASE_STUDY.md',
-    stack: 'Python, LLM, OSCAL',
+    stack: 'Python, Streamlit, sentence-transformers, LLM, OSCAL 1.2',
     summary:
       'Suggests Secure Controls Framework control IDs for IT policies, AWS Security Hub findings and audit scopes, for human review.',
     details: [
-      'Retrieval shortlist contains an officially mapped control in 62% of 221 definitions, against 46% by keyword and 23% by chance.',
+      'Each suggestion carries a NIST IR 8477 relationship and quotes that code checks against the source text.',
+      'Retrieval shortlist contains a published-mapping control in 62% of 221 definitions, against 46% by keyword and 23% by chance.',
       'That figure is a retrieval ceiling, not an accuracy claim.',
       'Deterministic gap analysis against frameworks such as SOC 2, with CSV and OSCAL export.',
     ],
-    status: 'Status: personal open-source tool with CI (ruff and bandit) and human review of every suggestion.',
+    status: 'Status: personal open-source tool, v0.2.0. CI runs tests, type checks and security scans. Every suggestion needs human review.',
   },
 ];
 
